@@ -1,9 +1,35 @@
 body {
     font-family: Arial, sans-serif;
     text-align: center;
-    margin-top: 100px;
+    margin: 0;
+    padding: 40px;
+    background-color: #f4f8fb;
 }
 
 h1 {
     font-size: 35px;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+div {
+    margin: 20px;
+    padding: 15px;
+}
+
+form {
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 400px;
+}
+
+input, select, button {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    cursor: pointer;
 }
